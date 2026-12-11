@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/yzhang/leek.p12",
+          "storePassword": "00000018C7CF58FEC054B4EA77AD76B06877DED0935E9C5D1E47F466861179982D5181BDBEC1E1D1",
+          "keyAlias": "leek",
+          "keyPassword": "000000183F0D883134BF05764B55DF0EA73AD6B0678D0FBA71AA7B94B579EEF177492E425EC04FC9",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/yzhang/Downloads/fishleekRelease.p7b",
+          "certpath": "C:/Users/yzhang/Downloads/leekfish.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.1(24)",
+        "compatibleSdkVersion": "6.1.1(24)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "韭菜养成记表盘"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "韭菜养成游戏化表盘"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "韭菜养成记"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "摸鱼养韭菜主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "上班摸鱼养韭菜，成为韭皇"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "摸鱼养韭菜"
+    },
+    {
+      "name": "form_display_name",
+      "value": "摸鱼养韭菜卡片"
+    },
+    {
+      "name": "form_desc",
+      "value": "桌面查看韭菜等级与今日摸鱼时长"
+    },
+    {
+      "name": "location_reason",
+      "value": "用于识别你所在的省份，在排行榜中显示和高亮"
+    }
+  ]
+}

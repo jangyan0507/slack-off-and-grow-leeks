@@ -1,0 +1,25 @@
+{
+  "forms": [
+    {
+      "name": "leek_card",
+      "displayName": "$string:form_display_name",
+      "description": "$string:form_desc",
+      "src": "./ets/widgets/pages/LeekCard.ets",
+      "uiSyntax": "arkts",
+      "window": {
+        "designWidth": 720,
+        "autoDesignWidth": true
+      },
+      "colorMode": "auto",
+      "isDefault": true,
+      "updateEnabled": true,
+      "updateDuration": 1,
+      "scheduledUpdateTime": "10:30",
+      "defaultDimension": "2*2",
+      "supportDimensions": [
+        "2*2",
+        "2*4"
+      ]
+    }
+  ]
+}

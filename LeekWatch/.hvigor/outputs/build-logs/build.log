@@ -1,0 +1,766 @@
+[2026-12-08T16:28:02.196] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:28:02.441] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:28:02.198] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  hvigorVersion: '6.26.22',
+  dependencies: { '@ohos/hvigor-ohos-plugin': '6.26.22' }
+}
+[2026-12-08T16:28:04.313] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:28:04.314] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=19420, sessionId exists=true
+[2026-12-08T16:28:04.337] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:28:04.350] [DEBUG] debug-file - java daemon started at port 45050 pid 25484
+[2026-12-08T16:28:04.381] [DEBUG] debug-file - session manager: set active socket. socketId=06Y4-U7bWBMdSbeUAAAB
+[2026-12-08T16:28:05.532] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:28:05.537] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:28:05.537] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:28:05.538] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:28:05.540] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:28:05.542] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:28:05.549] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:28:05.550] [DEBUG] debug-file - Since current hvigor version 6.24.2 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:28:05.550] [DEBUG] debug-file - Cache service initialization finished in 1 ms 
+[2026-12-08T16:28:05.552] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:28:12.329] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-12-08T16:28:12.330] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-12-08T16:28:12.330] [DEBUG] debug-file - Starting plugin build process
+[2026-12-08T16:28:12.330] [DEBUG] debug-file - App plugin prepare start...
+[2026-12-08T16:28:12.330] [DEBUG] debug-file - App plugin prepare end...
+[2026-12-08T16:28:12.330] [DEBUG] debug-file - App plugin creating...
+[2026-12-08T16:28:12.503] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:28:12.508] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:28:12.508] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+    at OhosLogger.printErrorExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5087)
+    at ValidateUtil.modelVersionCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3739)
+    at ProjectModelImpl.projectStatusCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:6335)
+    at new CoreProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:3048)
+    at new ProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+    at AppPluginBuilder.build (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js:1:756)
+    at PluginFactory.getAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:481)
+[2026-12-08T16:28:12.508] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+    at OhosLogger.printErrorExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5087)
+    at ValidateUtil.modelVersionCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3739)
+    at ProjectModelImpl.projectStatusCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:6335)
+    at new CoreProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:3048)
+    at new ProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+    at AppPluginBuilder.build (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js:1:756)
+    at PluginFactory.getAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:481)
+[2026-12-08T16:28:12.516] [ERROR] debug-file - BUILD FAILED in 6 s 973 ms 
+[2026-12-08T16:28:12.535] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:28:12.536] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:28:12.543] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:28:12.544] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:28:12.546] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-08T16:28:12.547] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:28:12.548] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:28:12.549] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:28:12.549] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:28:52.419] [DEBUG] debug-file - session manager: set active socket. socketId=X4qhKlHKADnr8AbUAAAD
+[2026-12-08T16:28:52.433] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:28:52.438] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:28:52.441] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:28:52.441] [DEBUG] debug-file - Since current hvigor version 6.24.2 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:28:52.446] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-12-08T16:28:52.447] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:28:52.452] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-12-08T16:28:52.453] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-12-08T16:28:52.453] [DEBUG] debug-file - Starting plugin build process
+[2026-12-08T16:28:52.453] [DEBUG] debug-file - App plugin prepare start...
+[2026-12-08T16:28:52.453] [DEBUG] debug-file - App plugin prepare end...
+[2026-12-08T16:28:52.453] [DEBUG] debug-file - App plugin creating...
+[2026-12-08T16:28:52.461] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:28:52.464] [ERROR] debug-file - [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:28:52.464] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+    at OhosLogger.printErrorExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5087)
+    at ValidateUtil.modelVersionCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3739)
+    at ProjectModelImpl.projectStatusCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:6335)
+    at new CoreProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:3048)
+    at new ProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+    at AppPluginBuilder.build (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js:1:756)
+    at PluginFactory.getAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:481)
+[2026-12-08T16:28:52.465] [ERROR] debug-file - AdaptorError: [31m00303024 Configuration Error
+Error Message: The project structure and configuration need to be upgraded before use.
+
+* Try the following:
+  > Go to Tools > Migrate Assistant use the migration tool to update the project structure and configuration with Deveco Studio, or refer to the guide to manually update the project structure and configuration.Verify that the modelVersion field in the hvigor-config.json5 or oh-package.json5 file is not empty.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-set-options#section1646051642919、https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-oh-package-json5
+[39m
+    at OhosLogger.printErrorExit (C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\src\base\log\hvigor-log.js:1:5087)
+    at ValidateUtil.modelVersionCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\utils\validate\validate-util.js:1:3739)
+    at ProjectModelImpl.projectStatusCheck (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:6335)
+    at new CoreProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:3048)
+    at new ProjectModelImpl (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+    at AppPluginBuilder.build (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\abstract-plugin-builder.js:1:756)
+    at PluginFactory.getAppPlugin (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor-ohos-plugin@6.26.22\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\factory\plugin-factory.js:1:481)
+[2026-12-08T16:28:52.472] [ERROR] debug-file - BUILD FAILED in 34 ms 
+[2026-12-08T16:28:52.486] [DEBUG] debug-file - There's no busy workers and idle workers need cleanup.
+[2026-12-08T16:28:52.487] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-08T16:28:52.520] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:28:52.521] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:28:52.520] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:28:52.522] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:29:37.484] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:29:37.777] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:29:37.486] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  hvigorVersion: '6.26.22',
+  dependencies: { '@ohos/hvigor': '6.26.22', '@ohos/hvigor-ohos-plugin': '6.26.22' }
+}
+[2026-12-08T16:29:39.564] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:29:39.566] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=25484, sessionId exists=true
+[2026-12-08T16:29:39.591] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:29:39.629] [DEBUG] debug-file - java daemon started at port 45050 pid 20280
+[2026-12-08T16:29:39.694] [DEBUG] debug-file - session manager: set active socket. socketId=0S3D6u7a3NAEVofcAAAB
+[2026-12-08T16:29:41.160] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:29:41.171] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:29:41.172] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:29:41.173] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:29:41.175] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:29:41.178] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:29:41.189] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:29:41.190] [DEBUG] debug-file - Since current hvigor version 6.26.22 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:29:41.196] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-12-08T16:29:41.198] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:29:41.265] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:29:41.266] [ERROR] debug-file - [31m00302039 Script Error
+[31mError Message: Failed to load or execute hvigorfile.ts: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js 
+At file: C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[31m
+* Try the following:
+  > Check whether the dependencies in hvigor-config.json5 were installed successfully.
+  > More info: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section557575213159
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:29:41.267] [DEBUG] debug-file - ERROR: stacktrace = Error: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+    at Module._load (node:internal/modules/cjs/loader:981:27)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts:4:28)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Object.extensionHandler (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\hooks\require-hook.js:1:1999)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+[2026-12-08T16:29:41.267] [ERROR] debug-file - Error: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+    at Module._load (node:internal/modules/cjs/loader:981:27)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts:4:28)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Object.extensionHandler (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\hooks\require-hook.js:1:1999)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+[2026-12-08T16:29:41.277] [ERROR] debug-file - BUILD FAILED in 97 ms 
+[2026-12-08T16:29:41.296] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:29:41.297] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:29:41.307] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"hvigor_failed","reason":"Server has disconnected."}
+[2026-12-08T16:29:41.308] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"CloseWatch","reason":"Server has disconnected."}
+[2026-12-08T16:29:41.309] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:29:41.309] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:29:41.309] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:29:41.309] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:29:41.309] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:29:41.310] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:29:41.310] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:29:41.310] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:29:41.311] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:29:41.311] [DEBUG] debug-file - ABORT_WORK sent to workers.
+[2026-12-08T16:29:41.311] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:32:36.892] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:32:37.178] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:32:36.893] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  hvigorVersion: '6.26.22',
+  dependencies: { '@ohos/hvigor': '6.26.22', '@ohos/hvigor-ohos-plugin': '6.26.22' }
+}
+[2026-12-08T16:32:39.284] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:32:39.286] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=20280, sessionId exists=true
+[2026-12-08T16:32:39.309] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:32:39.325] [DEBUG] debug-file - java daemon started at port 45050 pid 19428
+[2026-12-08T16:32:39.362] [DEBUG] debug-file - session manager: set active socket. socketId=KjQ1BMi1nke2iWKEAAAB
+[2026-12-08T16:32:40.817] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:32:40.828] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:32:40.829] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:32:40.830] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:32:40.832] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:32:40.834] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:32:40.844] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:32:40.845] [DEBUG] debug-file - Since current hvigor version 6.26.22 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:32:40.850] [DEBUG] debug-file - Cache service initialization finished in 5 ms 
+[2026-12-08T16:32:40.852] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:32:40.905] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:32:40.907] [ERROR] debug-file - [31m00302039 Script Error
+[31mError Message: Failed to load or execute hvigorfile.ts: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js 
+At file: C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[31m
+* Try the following:
+  > Check whether the dependencies in hvigor-config.json5 were installed successfully.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section557575213159
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:32:40.907] [DEBUG] debug-file - ERROR: stacktrace = Error: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+    at Module._load (node:internal/modules/cjs/loader:981:27)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts:4:28)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Object.extensionHandler (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\hooks\require-hook.js:1:1999)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+[2026-12-08T16:32:40.907] [ERROR] debug-file - Error: Cannot find module '@ohos/hvigor-ohos-plugin'
+Require stack:
+- C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\internal\lifecycle\configuration.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\index.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\cluster\worker-process-lifecycle.js
+- C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\daemon\process\daemon-process-boot-script.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1140:15)
+    at Module._load (node:internal/modules/cjs/loader:981:27)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+    at require (node:internal/modules/helpers:177:18)
+    at Object.<anonymous> (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts:4:28)
+    at Module._compile (node:internal/modules/cjs/loader:1364:14)
+    at Object.extensionHandler (C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\src\base\boot\hooks\require-hook.js:1:1999)
+    at Module.load (node:internal/modules/cjs/loader:1203:32)
+    at Module._load (node:internal/modules/cjs/loader:1019:12)
+    at Module.require (node:internal/modules/cjs/loader:1231:19)
+[2026-12-08T16:32:40.918] [ERROR] debug-file - BUILD FAILED in 82 ms 
+[2026-12-08T16:32:40.936] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:32:40.936] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:32:40.944] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"hvigor_failed","reason":"Server has disconnected."}
+[2026-12-08T16:32:40.945] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"CloseWatch","reason":"Server has disconnected."}
+[2026-12-08T16:32:40.945] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:32:40.946] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:32:40.946] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:32:40.946] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:32:40.946] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:32:40.946] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:32:40.947] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:32:40.947] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:32:40.947] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:32:40.948] [DEBUG] debug-file - ABORT_WORK sent to workers.
+[2026-12-08T16:32:40.948] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:19.533] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:34:19.828] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:34:19.534] [DEBUG] debug-file - env: hvigor-config.json5 content = {
+  modelVersion: '6.1.1',
+  hvigorVersion: '6.26.22',
+  dependencies: { '@ohos/hvigor': '6.26.22', '@ohos/hvigor-ohos-plugin': '6.26.22' }
+}
+[2026-12-08T16:34:21.440] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Users\yzhang\.hvigor\project_caches\3260c86b6820730fb30016687bfdd0c0\workspace\node_modules\.pnpm\@ohos+hvigor@6.26.22\node_modules\@ohos\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:34:21.442] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=19428, sessionId exists=true
+[2026-12-08T16:34:21.465] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:34:21.481] [DEBUG] debug-file - java daemon started at port 45050 pid 24256
+[2026-12-08T16:34:21.515] [DEBUG] debug-file - session manager: set active socket. socketId=cYHdGPrpBKoTe_x1AAAB
+[2026-12-08T16:34:23.035] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:23.048] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:34:23.048] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:34:23.049] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:34:23.052] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:34:23.055] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:34:23.065] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:34:23.065] [DEBUG] debug-file - Since current hvigor version 6.26.22 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:34:23.071] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-12-08T16:34:23.073] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:34:27.559] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-12-08T16:34:27.559] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-12-08T16:34:27.562] [DEBUG] debug-file - Starting plugin build process
+[2026-12-08T16:34:27.562] [DEBUG] debug-file - App plugin prepare start...
+[2026-12-08T16:34:27.562] [DEBUG] debug-file - App plugin prepare end...
+[2026-12-08T16:34:27.562] [DEBUG] debug-file - App plugin creating...
+[2026-12-08T16:34:27.733] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:34:27.734] [ERROR] debug-file - [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:34:27.734] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:34:27.735] [ERROR] debug-file - AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:34:27.743] [ERROR] debug-file - BUILD FAILED in 4 s 687 ms 
+[2026-12-08T16:34:27.764] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:34:27.764] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:34:27.774] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"hvigor_failed","reason":"Server has disconnected."}
+[2026-12-08T16:34:27.775] [DEBUG] debug-file - session manager: send message to worker process. WorkerThreadId: 0, data: {"type":"CloseWatch","reason":"Server has disconnected."}
+[2026-12-08T16:34:27.814] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-08T16:34:27.818] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:34:27.819] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:34:27.820] [DEBUG] debug-file - Current resident worker size: 0.
+[2026-12-08T16:34:27.821] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:27.822] [DEBUG] debug-file - ABORT_WORK sent to workers.
+[2026-12-08T16:34:27.822] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:27.822] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:27.823] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:34:56.629] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:34:56.911] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:34:56.630] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', hvigorVersion: '6.26.22', dependencies: {} }
+[2026-12-08T16:34:58.837] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:34:58.839] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=24256, sessionId exists=true
+[2026-12-08T16:34:58.863] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:34:58.879] [DEBUG] debug-file - java daemon started at port 45050 pid 25136
+[2026-12-08T16:34:58.916] [DEBUG] debug-file - session manager: set active socket. socketId=1QlMxwMRC7TsTUCZAAAB
+[2026-12-08T16:35:00.180] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:00.187] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:35:00.188] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:35:00.189] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:35:00.191] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:35:00.193] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:35:00.202] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:35:00.203] [DEBUG] debug-file - Since current hvigor version 6.24.2 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:35:00.208] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-12-08T16:35:00.210] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:35:04.762] [DEBUG] debug-file - hvigorfile, require result:  {}
+[2026-12-08T16:35:04.762] [DEBUG] debug-file - hvigorfile, binding system plugins {}
+[2026-12-08T16:35:04.764] [DEBUG] debug-file - Starting plugin build process
+[2026-12-08T16:35:04.764] [DEBUG] debug-file - App plugin prepare start...
+[2026-12-08T16:35:04.764] [DEBUG] debug-file - App plugin prepare end...
+[2026-12-08T16:35:04.764] [DEBUG] debug-file - App plugin creating...
+[2026-12-08T16:35:04.937] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:35:04.945] [ERROR] debug-file - [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:35:04.945] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:35:04.950] [ERROR] debug-file - AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/en/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:35:04.959] [ERROR] debug-file - BUILD FAILED in 4 s 765 ms 
+[2026-12-08T16:35:04.977] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:35:04.977] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:35:04.978] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-12-08T16:35:04.978] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:35:04.978] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:35:04.978] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:35:04.978] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:35:04.979] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:35:04.987] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:35:04.988] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:35:05.037] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-08T16:35:05.039] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:35:05.040] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:35:05.042] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:05.043] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:05.043] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:05.044] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:47.422] [DEBUG] debug-file - env: nodejsVersion=v18.20.1
+[2026-12-08T16:35:47.720] [DEBUG] debug-file - env: daemon=true
+[2026-12-08T16:35:47.423] [DEBUG] debug-file - env: hvigor-config.json5 content = { modelVersion: '6.1.1', hvigorVersion: '6.26.22', dependencies: {} }
+[2026-12-08T16:35:49.395] [DEBUG] debug-file - hvigor java daemon: Starting java daemon. jvmXmxValue=512m, jarPath=C:\Program Files\Huawei\DevEco Studio\tools\hvigor\hvigor\lib\hvigor-java-daemon.jar
+[2026-12-08T16:35:49.397] [DEBUG] debug-file - hvigor java daemon: Read cache file, 
+    port=45050, pid=25136, sessionId exists=true
+[2026-12-08T16:35:49.424] [DEBUG] debug-file - hvigor java daemon: tryConnect failed, Error: connect ECONNREFUSED 127.0.0.1:45050, will start new daemon
+[2026-12-08T16:35:49.449] [DEBUG] debug-file - java daemon started at port 45050 pid 19116
+[2026-12-08T16:35:49.491] [DEBUG] debug-file - session manager: set active socket. socketId=OmFek0NpEYH2zn3BAAAB
+[2026-12-08T16:35:49.791] [DEBUG] debug-file - javaProcess on stderr
+[2026-12-08T16:35:49.805] [DEBUG] debug-file - java daemon exit code:1 signal:null
+[2026-12-08T16:35:50.774] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:50.781] [DEBUG] debug-file - Since there is no instance or instance is terminated, create a new worker pool.
+[2026-12-08T16:35:50.781] [DEBUG] debug-file - Worker pool is initialized with config:  {
+  minPoolNum: 2,
+  maxPoolNum: undefined,
+  maxCoreSize: undefined,
+  cacheCapacity: undefined,
+  cacheTtl: undefined
+}
+[2026-12-08T16:35:50.783] [DEBUG] debug-file - Create  resident worker with id: 0.
+[2026-12-08T16:35:50.785] [DEBUG] debug-file - Create  resident worker with id: 1.
+[2026-12-08T16:35:50.788] [DEBUG] debug-file - Workers' log level updated to INFO
+[2026-12-08T16:35:50.796] [DEBUG] debug-file - Hvigor init with startParameters:{
+  hvigorfileTypeCheck: false,
+  parallelExecution: true,
+  incrementalExecution: true,
+  printStackTrace: false,
+  daemon: true,
+  analyze: 0,
+  logLevel: Level { level: 20000, levelStr: 'INFO', colour: 'green' },
+  optimizationStrategy: 'memory',
+  hotCompile: undefined,
+  hotReloadBuild: undefined,
+  customizedParam: undefined
+}
+[2026-12-08T16:35:50.797] [DEBUG] debug-file - Since current hvigor version 6.24.2 differs from last hvigor version 
+      undefined, delete file-cache.json and task-cache.json.
+[2026-12-08T16:35:50.801] [DEBUG] debug-file - Cache service initialization finished in 6 ms 
+[2026-12-08T16:35:50.804] [DEBUG] debug-file - hvigorfile, resolving C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\hvigorfile.ts
+[2026-12-08T16:35:55.809] [DEBUG] debug-file - hvigorfile, require result:  { default: {} }
+[2026-12-08T16:35:55.809] [DEBUG] debug-file - hvigorfile, binding system plugins null
+[2026-12-08T16:35:55.811] [DEBUG] debug-file - Starting plugin build process
+[2026-12-08T16:35:55.811] [DEBUG] debug-file - App plugin prepare start...
+[2026-12-08T16:35:55.812] [DEBUG] debug-file - App plugin prepare end...
+[2026-12-08T16:35:55.812] [DEBUG] debug-file - App plugin creating...
+[2026-12-08T16:35:56.050] [DEBUG] debug-file - hvigor build process will be closed with an error.
+[2026-12-08T16:35:56.065] [ERROR] debug-file - [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+
+[31m* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+
+[2026-12-08T16:35:56.065] [DEBUG] debug-file - ERROR: stacktrace = AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:35:56.065] [ERROR] debug-file - AdaptorError: [31m00302013 Script Error
+[31mError Message: The root node is not yet available for build. At file: hvigorfile.ts or hvigorconfig.ts
+[31m
+* Try the following:
+  > Check if hvigorconfig.ts uses APIs to get nodes (e.g., getRootNode(), getAllNodes()), and remove them if present.
+  > If hvigor-config.json5's dependencies contains @ohos/hvigor or @ohos/hvigor-ohos-plugin, remove them.
+  > If a plugin in hvigor-config.json5's dependencies has @ohos/hvigor or @ohos/hvigor-ohos-plugin in its package.json dependencies, move them to the plugin's devDependencies.
+  > More info: https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-errorcode-00302#section656195619207
+[39m
+    at HvigorLogger.printErrorExit (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\log\hvigor-log.js:1:7609)
+    at Hvigor._getRootNode (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1441)
+    at Hvigor.getRootNodeInternal (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor\src\base\external\core\hvigor.js:1:1280)
+    at ProjectBuildProfileLoader.getBuildProfile (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\utils\loader\file\project-build-profile-loader.js:1:690)
+    at ProjectModelImpl.projectBuildProfileCheck (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:9810)
+    at new CoreProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\core-project-model-impl.js:1:2787)
+    at new ProjectModelImpl (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\model\project\project-model-impl.js:1:596)
+    at new AppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\app-plugin.js:1:514)
+    at StageInitializationStrategy.createAppPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\strategy\stage-init-strategy.js:1:949)
+    at AppPluginBuilder.createPlugin (C:\Users\yzhang\DevEcoStudioProjects\LeekWatch\node_modules\@ohos\hvigor-ohos-plugin\src\plugin\builder\app-plugin-builder.js:1:1672)
+[2026-12-08T16:35:56.077] [ERROR] debug-file - BUILD FAILED in 5 s 288 ms 
+[2026-12-08T16:35:56.097] [DEBUG] debug-file - Cleanup worker 0.
+[2026-12-08T16:35:56.097] [DEBUG] debug-file - Worker 0 has been cleaned up.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Current idle worker size: 1.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Cleanup worker 1.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Worker 1 has been cleaned up.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Current idle worker size: 0.
+[2026-12-08T16:35:56.098] [DEBUG] debug-file - Current resident worker size: 2.
+[2026-12-08T16:35:56.105] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:35:56.106] [DEBUG] debug-file - session manager: send message to worker process.
+[2026-12-08T16:35:56.159] [DEBUG] debug-file - hvigor build process will be closed.
+[2026-12-08T16:35:56.161] [DEBUG] debug-file - worker[0] exits with exit code 1.
+[2026-12-08T16:35:56.162] [DEBUG] debug-file - worker[1] exits with exit code 1.
+[2026-12-08T16:35:56.164] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:56.164] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:56.164] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.
+[2026-12-08T16:35:56.164] [DEBUG] debug-file - watch worker: worker id should be larger than 0. Nothing will be sent to any worker thread.

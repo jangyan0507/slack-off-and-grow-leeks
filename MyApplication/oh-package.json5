@@ -1,0 +1,11 @@
+{
+  "name": "leek-watchface",
+  "version": "1.0.0",
+  "description": "韭菜养成记 - 游戏化步数表盘",
+  "modelVersion": "6.1.1",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@ohos/hypium": "1.0.25"
+  }
+}

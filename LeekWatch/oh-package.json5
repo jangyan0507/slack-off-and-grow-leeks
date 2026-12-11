@@ -1,0 +1,10 @@
+{
+  "modelVersion": "6.1.1",
+  "name": "leekwatch",
+  "version": "1.0.0",
+  "description": "韭菜养成记表盘",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
